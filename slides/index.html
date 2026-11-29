@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Рынок парфюмерии – семестровая работа</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<div class="deck" id="deck">
+
+  <section class="slide active">
+    <div class="kicker">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 16.8 5.8 21.3l2.4-7.4L2 9.4h7.6z"/></svg>
+      КемГУ · Институт цифры
+    </div>
+    <h1>Рынок парфюмерии:<br><span class="accent">что выбирает покупатель</span></h1>
+    <div class="rule"></div>
+    <p class="sub">Семестровая работа по маркетингу</p>
+    <div class="footer-note">
+      Хадралиев Роман Гасанович · 09.03.03 «Прикладная информатика»<br>
+      Научный руководитель: доцент, кандидат технических наук Коновалова О.В. · Кемерово, 2026
+    </div>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">Постановка исследования</div>
+    <h2>Что и зачем исследуем</h2>
+    <div class="grid g2">
+      <div class="card">
+        <h3>Объект</h3>
+        <p>Российский рынок парфюмерии: от масс-маркета до нишевого сегмента.</p>
+      </div>
+      <div class="card">
+        <h3>Предмет</h3>
+        <p>Как покупатели выбирают аромат и почему остаются верны бренду.</p>
+      </div>
+    </div>
+    <div class="card card-accent">
+      <h3>Цель</h3>
+      <p>Понять ключевые факторы выбора и предложить бизнесу практические рекомендации.</p>
+    </div>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">Рынок в цифрах</div>
+    <h2>Масштаб и лидеры</h2>
+    <div class="grid g3">
+      <div class="card stat"><b>1,2–1,3 трлн ₽</b><span>оборот парфюмерии и косметики в России, 2025 год</span></div>
+      <div class="card stat"><b>+7–15%</b><span>прирост в денежном выражении</span></div>
+      <div class="card stat"><b>620+</b><span>отечественных производителей</span></div>
+    </div>
+    <div class="card card-spaced">
+      <div class="chart-title">Годовая выручка лидеров бьюти-ритейла, млрд ₽</div>
+      <div class="hbar">
+        <div class="hbar-row">
+          <div class="lbl">Золотое Яблоко</div>
+          <div class="hbar-track"><div class="hbar-fill" style="width:100%"></div></div>
+          <div class="val">155,5</div>
+        </div>
+        <div class="hbar-row">
+          <div class="lbl">Лэтуаль</div>
+          <div class="hbar-track"><div class="hbar-fill" style="width:57.4%"></div></div>
+          <div class="val">89,3</div>
+        </div>
+        <div class="hbar-row">
+          <div class="lbl">Рив Гош</div>
+          <div class="hbar-track"><div class="hbar-fill" style="width:24.1%"></div></div>
+          <div class="val">37,4</div>
+        </div>
+      </div>
+      <div class="footer-note footer-note--flush">
+        <span class="accent-green-bold">+66% за год</span> – динамика «Золотого Яблока»
+      </div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">Тренды</div>
+    <h2>Что меняется на рынке</h2>
+    <ul class="clean">
+      <li><b class="accent">Мини-форматы и пробники.</b> Покупатели сначала пробуют небольшой объём, а затем приобретают полноразмерный флакон.</li>
+      <li><b class="accent">Рост мужского сегмента.</b> Мужская парфюмерия растёт быстрее женской: +20% против +13%.</li>
+      <li><b class="accent">Унисекс-композиции.</b> Более 70% новинок нишевого сегмента – унисекс.</li>
+      <li><b class="accent">Локальные бренды.</b> Российские марки используют узнаваемые ноты: хвою, мох, берёзу.</li>
+      <li><b class="accent">Переход в приложения ритейлеров.</b> Покупатели дорогих ароматов доверяют специализированным сетям больше, чем маркетплейсам.</li>
+      <li><b class="accent">Ближневосточная парфюмерия.</b> Марки Lattafa и Rasasi предлагают стойкость и доступную цену в среднем сегменте.</li>
+    </ul>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">Методы</div>
+    <h2>Как проводилось исследование</h2>
+    <div class="grid g2">
+      <div class="card">
+        <h3>Сбор данных</h3>
+        <ul>
+          <li>Анализ официальной статистики и отраслевых отчётов.</li>
+          <li>Сравнение бизнес-моделей и цен конкурентов.</li>
+          <li>Онлайн-опрос 157 респондентов в возрасте 18–55 лет.</li>
+          <li>Анализ отзывов и обсуждений в тематических сообществах.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Этапы работы</h3>
+        <ul>
+          <li>Сбор и проверка вторичных данных.</li>
+          <li>Составление анкеты: скрининг, шкала Лайкерта, демографические вопросы.</li>
+          <li>Полевой сбор и контроль качества ответов.</li>
+          <li>Анализ, визуализация и проверка гипотез.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">Выборка · N = 157</div>
+    <h2>Кто участвовал в опросе</h2>
+    <div class="grid g2">
+      <div class="card">
+        <div class="chart-title">Гендерный состав</div>
+        <div class="donut-wrap">
+          <svg width="150" height="150" viewBox="0 0 42 42" aria-label="Гендерная структура">
+            <circle cx="21" cy="21" r="15.9" fill="none" stroke="#e8efff" stroke-width="7"/>
+            <circle cx="21" cy="21" r="15.9" fill="none" stroke="#2563eb" stroke-width="7"
+                    stroke-dasharray="69 31" stroke-dashoffset="25" transform="rotate(-90 21 21)"/>
+            <text x="21" y="20" text-anchor="middle" font-size="7.5" font-weight="700" fill="#1b2430">69%</text>
+            <text x="21" y="26" text-anchor="middle" font-size="3.2" fill="#6b7787">женщины</text>
+          </svg>
+          <div class="legend">
+            <div><span class="dot dot-blue"></span>Женщины – 108 человек (69%)</div>
+            <div><span class="dot dot-green"></span>Мужчины – 49 человек (31%)</div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="chart-title">Возрастные группы</div>
+        <div class="hbar">
+          <div class="hbar-row">
+            <div class="lbl">16–21</div>
+            <div class="hbar-track"><div class="hbar-fill" style="width:66.7%"></div></div>
+            <div class="val">22%</div>
+          </div>
+          <div class="hbar-row">
+            <div class="lbl">22–30</div>
+            <div class="hbar-track"><div class="hbar-fill" style="width:100%"></div></div>
+            <div class="val">33%</div>
+          </div>
+          <div class="hbar-row">
+            <div class="lbl">31–40</div>
+            <div class="hbar-track"><div class="hbar-fill" style="width:75.8%"></div></div>
+            <div class="val">25%</div>
+          </div>
+          <div class="hbar-row">
+            <div class="lbl">41 и старше</div>
+            <div class="hbar-track"><div class="hbar-fill" style="width:60.6%"></div></div>
+            <div class="val">20%</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">Каналы</div>
+    <h2>Где покупают в зависимости от сегмента</h2>
+    <div class="card">
+      <div class="chart-title">Доля покупателей по каналам, %</div>
+      <div class="stack">
+        <div class="stack-row">
+          <div class="lbl">Эконом</div>
+          <div class="stack-bar"><div class="s1" style="width:55%">55%</div><div class="s2" style="width:30%">30%</div></div>
+        </div>
+        <div class="stack-row">
+          <div class="lbl">Масс-маркет</div>
+          <div class="stack-bar"><div class="s1" style="width:45%">45%</div><div class="s2" style="width:35%">35%</div></div>
+        </div>
+        <div class="stack-row">
+          <div class="lbl">Ниша</div>
+          <div class="stack-bar"><div class="s1" style="width:20%">20%</div><div class="s2" style="width:40%">40%</div></div>
+        </div>
+        <div class="stack-row">
+          <div class="lbl">Люкс</div>
+          <div class="stack-bar"><div class="s1" style="width:15%">15%</div><div class="s2" style="width:40%">40%</div></div>
+        </div>
+        <div class="stack-row">
+          <div class="lbl">41 и старше</div>
+          <div class="stack-bar"><div class="s1" style="width:10%">10%</div><div class="s2" style="width:60%">60%</div></div>
+        </div>
+      </div>
+      <div class="stack-legend">
+        <span><span class="dot dot-blue"></span>Маркетплейсы (WB, Ozon)</span>
+        <span><span class="dot dot-green"></span>Специализированные сети, мини-форматы, бутики</span>
+      </div>
+    </div>
+    <p class="footer-note">С ростом сегмента покупатели всё чаще выбирают специализированные каналы: важны возможность протестировать аромат и гарантия подлинности.</p>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">Критерии выбора</div>
+    <h2>Что важно при выборе аромата</h2>
+    <div class="card">
+      <div class="chart-title">Средний балл по шкале от 1 до 5</div>
+      <div class="likert">
+        <div class="likert-row">
+          <div class="lbl">Уникальность звучания</div>
+          <div class="likert-track"><div class="likert-fill blue" style="width:100%"></div></div>
+          <div class="likert-score blue">5.0 / 3.0</div>
+        </div>
+        <div class="likert-row">
+          <div class="lbl">Стойкость и шлейф</div>
+          <div class="likert-track"><div class="likert-fill blue" style="width:90%"></div></div>
+          <div class="likert-score blue">4.5 / 4.5</div>
+        </div>
+        <div class="likert-row">
+          <div class="lbl">Дизайн флакона</div>
+          <div class="likert-track"><div class="likert-fill blue" style="width:80%"></div></div>
+          <div class="likert-score blue">4.0 / 3.5</div>
+        </div>
+        <div class="likert-row">
+          <div class="lbl">Отзывы блогеров</div>
+          <div class="likert-track"><div class="likert-fill blue" style="width:70%"></div></div>
+          <div class="likert-score blue">3.5 / 4.0</div>
+        </div>
+        <div class="likert-row">
+          <div class="lbl">Престиж бренда</div>
+          <div class="likert-track"><div class="likert-fill blue" style="width:60%"></div></div>
+          <div class="likert-score blue">3.0 / 2.5</div>
+        </div>
+        <div class="likert-row">
+          <div class="lbl">Цена и скидки</div>
+          <div class="likert-track"><div class="likert-fill blue" style="width:60%"></div></div>
+          <div class="likert-score blue">3.0 / 4.5</div>
+        </div>
+      </div>
+      <div class="footer-note footer-note--flush">
+        <span class="accent-blue-bold">Синий</span> – нишевая парфюмерия ·
+        <span class="accent-gray-bold">серый</span> – масс-маркет
+      </div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">Гипотезы и результаты</div>
+    <h2>Что подтвердилось</h2>
+    <div class="grid g3">
+      <div class="card">
+        <div class="icon icon-check">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.5 2.5L16 9.5"/></svg>
+        </div>
+        <h3>H1 · Подтверждена</h3>
+        <p>Покупатели сначала приобретают мини-формат, а затем полноразмерный флакон.</p>
+      </div>
+      <div class="card">
+        <div class="icon icon-check">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.5 2.5L16 9.5"/></svg>
+        </div>
+        <h3>H2 · Подтверждена</h3>
+        <p>В среднем и высоком сегментах покупатели доверяют специализированным сетям больше, чем маркетплейсам.</p>
+      </div>
+      <div class="card">
+        <div class="icon icon-check">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.5 2.5L16 9.5"/></svg>
+        </div>
+        <h3>H3 · Подтверждена</h3>
+        <p>Для аудитории 22–35 лет уникальность аромата важнее престижа бренда.</p>
+      </div>
+    </div>
+    <div class="grid g2 card-spaced">
+      <div class="card">
+        <div class="bigstat"><b>60%</b><span>аудитории 41+</span></div>
+        <p class="muted">покупают в специализированных сетях и бутиках</p>
+      </div>
+      <div class="card">
+        <div class="bigstat"><b>5.0 против 3.0</b><span>балла</span></div>
+        <p class="muted">уникальность звучания против престижа бренда в нишевом сегменте</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">Стратегический анализ</div>
+    <h2>SWOT: рынок парфюмерии России</h2>
+    <div class="swot">
+      <div class="swot-cell s">
+        <h3><span class="badge">S</span> Сильные стороны</h3>
+        <ul>
+          <li>Рост внутреннего производства</li>
+          <li>Сильные локальные нишевые бренды</li>
+          <li>Развитая омниканальная розница</li>
+        </ul>
+      </div>
+      <div class="swot-cell w">
+        <h3><span class="badge">W</span> Слабые стороны</h3>
+        <ul>
+          <li>Зависимость от импортного сырья</li>
+          <li>Риск контрафакта в онлайн-канале</li>
+          <li>Слабая узнаваемость локальных марок</li>
+        </ul>
+      </div>
+      <div class="swot-cell o">
+        <h3><span class="badge">O</span> Возможности</h3>
+        <ul>
+          <li>Рост нишевого сегмента и мини-форматов</li>
+          <li>Мужской сегмент и унисекс-композиции</li>
+          <li>Экспорт российских брендов</li>
+        </ul>
+      </div>
+      <div class="swot-cell t">
+        <h3><span class="badge">T</span> Угрозы</h3>
+        <ul>
+          <li>Конкуренция с ближневосточными марками</li>
+          <li>Колебания курса и логистики</li>
+          <li>Ужесточение регулирования</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">Стратегический анализ</div>
+    <h2>PESTEL: факторы макросреды</h2>
+    <div class="pestel">
+      <div class="pestel-cell">
+        <div class="letter">P</div>
+        <div><h4>Политика</h4><p>Импортозамещение, поддержка локальных производителей, регулирование маркировки.</p></div>
+      </div>
+      <div class="pestel-cell">
+        <div class="letter">E</div>
+        <div><h4>Экономика</h4><p>Рост цен на сырьё и логистику, чувствительность к курсу, рост среднего чека.</p></div>
+      </div>
+      <div class="pestel-cell">
+        <div class="letter">S</div>
+        <div><h4>Социальная сфера</h4><p>Индивидуализация, культура ухода за собой, рост мужского потребления, унисекс.</p></div>
+      </div>
+      <div class="pestel-cell">
+        <div class="letter">T</div>
+        <div><h4>Технологии</h4><p>Электронная коммерция, приложения ритейлеров, отзывы покупателей, онлайн-подбор аромата.</p></div>
+      </div>
+      <div class="pestel-cell">
+        <div class="letter">E</div>
+        <div><h4>Экология</h4><p>Спрос на refill-форматы, устойчивая упаковка, этичное сырьё.</p></div>
+      </div>
+      <div class="pestel-cell">
+        <div class="letter">L</div>
+        <div><h4>Право</h4><p>Маркировка «Честный знак», защита прав потребителей, борьба с контрафактом.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">Выводы и рекомендации</div>
+    <h2>Что делать бизнесу</h2>
+    <div class="grid g2">
+      <div class="card">
+        <h3>Выводы</h3>
+        <ul>
+          <li>Рынок растёт в денежном выражении, но осторожен в объёмах.</li>
+          <li>Импортозамещение усиливается, однако люкс и ниша остаются за международными марками.</li>
+          <li>Покупатель рационален: мини-форматы снижают риск.</li>
+          <li>Доверие – главный барьер онлайн-покупки.</li>
+          <li>Индивидуальность важнее громкого имени.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Рекомендации</h3>
+        <ul>
+          <li>Развивать мини-форматы и пробники.</li>
+          <li>Выпускать локальные линейки и унисекс-композиции.</li>
+          <li>Делать цену за миллилитр прозрачной, предлагать наборы.</li>
+          <li>Развивать собственные приложения и омниканальный опыт.</li>
+          <li>Гарантировать подлинность и работать с отзывами покупателей.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">Семестровая работа</div>
+    <h1>Спасибо<br><span class="accent">за внимание</span></h1>
+    <div class="rule"></div>
+  </section>
+
+</div>
+
+<div class="nav">
+  <button id="prev" aria-label="Назад">←</button>
+  <div class="counter"><span id="cur">1</span> / <span id="total">13</span></div>
+  <button id="next" aria-label="Вперёд">→</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
