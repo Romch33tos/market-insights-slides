@@ -35,4 +35,4 @@
 - 📄 [Семестровая работа (Google Docs)](https://docs.google.com/document/d/1V7qoyq2Sp6wJi6Hvwu7AffuPRNEluXQIgUi54SN91Z8/edit?usp=sharing)
 - 📝 [Анкета опроса (Google Forms)](https://docs.google.com/forms/d/e/1FAIpQLSd5a93SgQ4nvTCjW0O-pqgihgBpVFhMEqrGy3WXCCHnMzhGxA/viewform?usp=sharing&ouid=112794141893077175505)
 - 📊 [Результаты ответов (Google Sheets)](https://docs.google.com/spreadsheets/d/1udEUS30ID2aJt_etY25ndVAUrrN1mV1c5r6dnumjNnA/edit?usp=sharing)
-- 🌐 [Презентация на GitHub Pages](https://github.com/Romch33tos/market-insights-slides)
+- 🌐 [Презентация на GitHub Pages](https://romch33tos.github.io/market-insights-slides/)
