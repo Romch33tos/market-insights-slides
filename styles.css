@@ -326,3 +326,72 @@ ul.clean li::before {
 .dot-green {
   background: var(--green);
 }
+
+.chart-title {
+  font-size: .85rem;
+  color: var(--muted);
+  font-weight: 600;
+  margin-bottom: .6rem;
+}
+
+.hbar {
+  display: flex;
+  flex-direction: column;
+  gap: .75rem;
+}
+
+.hbar-row {
+  display: grid;
+  grid-template-columns: 130px 1fr 80px;
+  align-items: center;
+  gap: .6rem;
+}
+
+.hbar-row .lbl {
+  font-size: .9rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.hbar-track {
+  background: var(--blue-soft);
+  border-radius: 8px;
+  height: 24px;
+  overflow: hidden;
+}
+
+.hbar-fill {
+  height: 100%;
+  border-radius: 8px;
+  background: var(--blue);
+  transition: width .8s ease;
+}
+
+.hbar-fill.green {
+  background: var(--green);
+}
+
+.hbar-row .val {
+  font-size: .9rem;
+  font-weight: 700;
+  color: var(--blue);
+  text-align: right;
+}
+
+.hbar-row .val.green {
+  color: var(--green);
+}
+
+.donut-wrap {
+  display: flex;
+  align-items: center;
+  gap: 1.4rem;
+  flex-wrap: wrap;
+}
+
+.legend {
+  display: flex;
+  flex-direction: column;
+  gap: .45rem;
+  font-size: .9rem;
+}
