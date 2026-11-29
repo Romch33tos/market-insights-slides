@@ -27,4 +27,23 @@
   document.getElementById('prev').addEventListener('click', prev);
 
   show(0);
+
+    document.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight' || e.key === ' ' || e.key === 'PageDown') {
+      e.preventDefault();
+      next();
+    }
+    if (e.key === 'ArrowLeft' || e.key === 'PageUp') {
+      e.preventDefault();
+      prev();
+    }
+    if (e.key === 'Home') {
+      e.preventDefault();
+      show(0);
+    }
+    if (e.key === 'End') {
+      e.preventDefault();
+      show(total - 1);
+    }
+  });
 })();
